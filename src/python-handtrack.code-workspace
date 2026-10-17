@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "../../../Study/Handtrack/python-handtrack"
+		},
+		{
+			"path": "D:/laragon/www/SiPerpus"
+		},
+		{
+			"name": "esp_ir_sensor",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
